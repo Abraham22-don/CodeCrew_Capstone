@@ -271,14 +271,12 @@ Implementation references: https://node-postgres.com/features/queries and https:
 
 One role exists: authenticated shared-workspace participant. A visitor without the code can see the login page and public health endpoint but cannot read or mutate coursework. A participant can create courses, create/edit/delete assignments, change statuses, filter coursework, and review deadlines/completion. There are no separate administrator/student roles.
 
-## AI assistance disclosure
+## AI assistance disclosure and Student Roles
 
-ChatGPT assisted with adapting the supplied React UI, implementing the Express/PostgreSQL integration, adding the authentication and protected sessions, and creating automated tests. Jordan performed the reported local PostgreSQL setup and coursework workflow checks, configured the Render and Neon deployment, and reported successful hosted persistence and sign-out checks. ChatGPT also assisted with deployment instructions and this README. Each team member should review the generated code and describe their own contributions accurately.
+The project was started with an existing REACT frontend that included our initial version 1 containing the basic pages, nav, styling, and a simple dashboard with local data. This frontend was created with all 3 members input. ChatGPT - 6 was used to assist in adapting that prototype into Version 2 containing the backend, with Jordan overseeing the suggested changes, ensuring they match the scope of the project, implementation, and then manual testing. It assisted with connecting the Express API, providing guided steps to setting up and connecting the PostgreSQL database. It also helped with the implementation of the authentication method. It assisted with troubleshooting and automated testing of the project on the local side. VS Code's autocomplete was used to quickly create documentation and finish lines of code after being checked for consistency with other portions of the project. 
+
+We also fed ChatGPT our test instructions, setup instructions, workflows, test results, etc. and had it organize that information into this README file. 
 
 Authentication implementation references: https://expressjs.com/en/resources/middleware/session/ and https://github.com/voxpelli/node-connect-pg-simple
 
-## Individual contributions and submission evidence
 
-Use Git history and pull requests to document each student's work. Each member should provide their name, the features or files they implemented or reviewed, relevant commit or PR links, and testing performed. Contributions from other members are not inferred from the repository owner or branch names.
-
-Before final submission, add the complete team roster and individual contribution summaries, retain workflow test evidence, and provide the instructor with the live URL and access code through a private course-approved channel.
